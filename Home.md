@@ -13,7 +13,7 @@ github地址:地址:[https://github.com/ShumeiHe](https://github.com/ShumeiHe)
 特长：前端设计
 万玙
 学号:201606120102 
-github地址:https://[github.com/WAN-Y](github.com/WAN-Y)
+github地址:[https://github.com/WAN-Y](https://github.com/WAN-Y)
 角色：开发&测试
 特长：编码测试
 何志威
